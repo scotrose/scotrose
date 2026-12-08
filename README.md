@@ -32,7 +32,8 @@ I care about **thoughtful engineering**, **maintainable systems**, and **collabo
 
 | Period | Role | Organization |
 | :--- | :--- | :--- |
-| **Jun 2024 – Sep 2026** | 🚀 Lead Software Engineer | **Lyntris** |
+| **Oct 2025 – Sep 2026** | 🚀 Tech Team Lead | **Nuance Communications(a Microsoft company)** |
+| **Jun 2024 – Sep 2025** | 🎯 Lead Software Engineer | **Lyntris** |
 | **Mar 2020 – May 2024** | 🤝 Senior Software Consultant | **Splunk** |
 | **May 2014 – Feb 2020** | 🛡️ Software Developer / Security Specialist | **Concurrent Technologies Corporation** |
 
